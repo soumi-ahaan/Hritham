@@ -1,0 +1,60 @@
+@import "tailwindcss";
+body{
+  font-family: "Red Hat Display", sans-serif;
+  background-color: #f1f7f2;
+}
+.heading{
+  font-family: "Newsreader", serif;
+}
+
+@keyframes heroFadeUp {
+          from {
+            opacity: 0;
+            transform: translateY(22px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        .hero-content-enter {
+          animation: heroFadeUp 900ms ease both;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .hero-content-enter {
+            animation: none;
+          }
+        }
+
+/* Testimonials */
+
+@keyframes testimonialFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.testimonial-enter {
+  animation: testimonialFade 0.8s ease both;
+}
+@keyframes testimonialEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.testimonial-enter {
+  animation: testimonialEnter 700ms ease both;
+}
