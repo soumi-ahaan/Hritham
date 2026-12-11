@@ -1,13 +1,13 @@
 
 import { useEffect, useState } from "react";
-import brownDancer from "../../../assets/brownDancer.png";
-import beigedancer from "../../../assets/beigedancer.png";
+import browndancer from "../../../assets/browndancer.png";
+import beigeDancer from "../../../assets/beigeDancer.png";
 import {ArrowUpRightIcon , CaretLeftIcon, CaretRightIcon } from "@phosphor-icons/react";
 
 const slides = [
   {
     id: 1,
-    image: brownDancer,
+    image: browndancer,
     eyebrow: "THE ART OF MOVEMENT",
     title: "Dance with your",
     highlight: "whole heart.",
@@ -17,7 +17,7 @@ const slides = [
   },
   {
     id: 2,
-    image: beigedancer,
+    image: beigeDancer,
     eyebrow: "EXPRESS YOURSELF",
     title: "Let movement",
     highlight: "tell your story.",
