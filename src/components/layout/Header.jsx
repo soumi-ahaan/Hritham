@@ -43,7 +43,7 @@ export default function Header() {
       <header className="absolute inset-x-0 top-0 z-30">
         <div className="mx-auto flex max-w-[1440px] relative  px-4 md:px-8 xl:px-[60px] items-center justify-between  bg-transparent py-10">
           {/* Logo */}
-          <Link to="/" className="text-white text-4xl xl:text-5xl font-light tracking-normal">
+          <Link to="/" className="heading text-white text-4xl xl:text-5xl font-light tracking-normal">
             Hritham
           </Link>
 

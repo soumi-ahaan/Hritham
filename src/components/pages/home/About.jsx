@@ -47,7 +47,7 @@ export default function Practices() {
               Who We Are
             </span>
 
-            <h2 className="font-heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
+            <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
               Our Story
             </h2>
 

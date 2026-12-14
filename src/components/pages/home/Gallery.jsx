@@ -32,7 +32,7 @@ const Gallery = () => {
                             Fashion • Lifestyle • Inspiration
                         </span>
 
-                        <h2 className="font-heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
+                         <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
                             Our Gallery
                         </h2>
                     </div>

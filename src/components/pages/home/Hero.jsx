@@ -99,7 +99,7 @@ export default function Hero() {
 
             {/* Heading */}
 
-            <h1 className="mt-6 font-heading italic text-[clamp(1.8rem,4vw,5.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#F7F2EC]">
+            <h1 className="mt-6 heading italic text-[clamp(1.8rem,4vw,5.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#F7F2EC]">
               {slide.title}
 
               <span className="mt-2 block  font-normal text-[#E8D4BE]">
@@ -172,7 +172,7 @@ export default function Hero() {
           <button
             onClick={prevSlide}
             aria-label="Previous slide"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#F2E7D5]/60 text-[#F7F2EC] transition-all duration-300 hover:bg-[#F2E7D5] hover:text-[#3B2A20]"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#F2E7D5]/60 text-[#F7F2EC] cursor-pointer transition-all duration-300 hover:bg-[#F2E7D5] hover:text-[#3B2A20]"
           >
             <CaretLeftIcon size={20} />
           </button>
@@ -199,7 +199,7 @@ export default function Hero() {
           <button
             onClick={nextSlide}
             aria-label="Next slide"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#F2E7D5]/60 text-[#F7F2EC] transition-all duration-300 hover:bg-[#F2E7D5] hover:text-[#3B2A20]"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#F2E7D5]/60 text-[#F7F2EC] cursor-pointer transition-all duration-300 hover:bg-[#F2E7D5] hover:text-[#3B2A20]"
           >
             <CaretRightIcon size={20} />
           </button>
