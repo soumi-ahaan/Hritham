@@ -3,7 +3,7 @@ import { ArrowUpRightIcon } from "@phosphor-icons/react";
 
 export default function Practices() {
   return (
-    <section className="overflow-hidden bg-[#F7F6F3] py-[clamp(4rem,8vw,7rem)]">
+    <section className="overflow-hidden bg-[#F7F6F3] pt-24">
 
       <div className="relative mx-auto max-w-[1440px] px-[clamp(1.25rem,4.2vw,3.75rem)]">
         
@@ -17,7 +17,7 @@ export default function Practices() {
           The beauty of movement
         </span>
             {/* Responsive image wrapper */}
-            <div className="relative aspect-[1.12/1] w-full">
+            <div className="relative aspect-1/1 w-full">
 
               {/* First image */}
               <div className="absolute left-0 top-0 h-[75%] w-[58%] overflow-hidden">

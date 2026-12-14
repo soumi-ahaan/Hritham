@@ -29,7 +29,7 @@ const danceStyles = [
 
 const DanceStyles = () => {
   return (
-    <section className="w-full overflow-hidden bg-white py-16 sm:py-20">
+    <section className="w-full overflow-hidden bg-white pt-16 pb-32">
 
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 xl:px-[60px]">
 
@@ -80,7 +80,7 @@ const DanceStyles = () => {
         </div>
 
         {/* Apply Button */}
-        <div className="mt-16 flex justify-center lg:mt-20">
+        <div className="mt-16 flex justify-center lg:mt-8">
            <a
               href="#classes"
               className="group mt-8 inline-flex w-fit  items-center gap-3 px-4 py-2.5 lg:px-6 lg:py-3.5 text-xs font-bold uppercase tracking-[0.18em] text-[#242424] shadow-lg shadow-[#3B2A20]/10 transition-colors duration-300 hover:text-[#3B2A20]"
