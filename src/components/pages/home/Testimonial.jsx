@@ -1,39 +1,28 @@
 
 import { useEffect, useState } from "react";
-import quote from "../../../assets/quote.png";
-import rev from "../../../assets/rev.jpg";
-import { CaretLeftIcon, CaretRightIcon } from "@phosphor-icons/react";
+import { StarIcon, StarHalfIcon } from "@phosphor-icons/react";
+import google from "../../../assets/google.png";
 
 const testimonials = [
   {
     id: 1,
-    text: "Ballet has the power to express our humanity in all of its unpredictable beauty.",
-    author: "The Art of Dance",
+    text: "The classes are welcoming and enjoyable. I've become more confident and look forward to every session.",
+    author: "A Happy Student",
   },
   {
     id: 2,
-    text: "Dance is the hidden language of the soul, where every movement tells a beautiful story.",
-    author: "The Beauty of Movement",
+    text: "A wonderful place to learn dance. The guidance makes even beginners feel comfortable and motivated.",
+    author: "A Dance Enthusiast",
   },
   {
     id: 3,
-    text: "Through dance, we discover freedom, embrace expression, and find the courage to be ourselves.",
-    author: "A Passion for Dance",
+    text: "Every class is a new experience. I love the positive atmosphere and the opportunity to improve.",
+    author: "A Hritham Student",
   },
 ];
 
 export default function Testimonial() {
   const [activeSlide, setActiveSlide] = useState(0);
-
-  const nextSlide = () => {
-    setActiveSlide((prev) => (prev + 1) % testimonials.length);
-  };
-
-  const prevSlide = () => {
-    setActiveSlide(
-      (prev) => (prev - 1 + testimonials.length) % testimonials.length
-    );
-  };
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -46,83 +35,97 @@ export default function Testimonial() {
   const testimonial = testimonials[activeSlide];
 
   return (
-    <section className="relative isolate flex min-h-[320px] items-center justify-center overflow-hidden bg-[#171717] px-6 pt-24 sm:min-h-[360px] lg:min-h-[480px]">
+    <section className="bg-[#F2EEE5] px-5 py-14 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-6xl">
 
-      {/* Background image */}
-      <div
-        className="absolute inset-0 -z-20 bg-cover bg-no-repeat bg-left md:bg-[center_top_0rem]  bg-blend-overlay"
-        style={{ backgroundImage: `url(${rev})` }}
-      />
+        {/* Heading */}
+         <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] text-center font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
+          Reviews
+        </h2>
 
-      {/* Dark overlay */}
-      <div className="absolute inset-0 -z-10 bg-black/50" />
+        {/* Review summary */}
+        <div className="mt-10 flex flex-col items-center justify-center gap-6 sm:flex-row sm:gap-8">
 
-      {/* Testimonial content */}
-      <div className="relative mx-auto flex w-full max-w-3xl flex-col items-center px-4 py-8 text-center">
+          {/* Google rating */}
+          <div className="flex flex-col items-center">
+            <div className="flex items-center gap-2">
+              <span className="text-2xl font-semibold text-[#171717]">
+                4.8
+              </span>
 
-        {/* Decorative heart */}
-        <img
-          src={quote}
-          alt=""
-          className="h-16 w-16 object-contain lg:h-32 lg:w-32"
-        />
+              <div className="flex gap-0.5 text-[#FFC107]">
+                {[...Array(4)].map((_, index) => (
+                  <StarIcon
+                    key={index}
+                    size={19}
+                    weight="fill"
+                  />
+                ))}<StarHalfIcon size={19}
+                    weight="fill"/>
+              </div>
+            </div>
+           <div className="flex items-center gap-2">
+            <img src={google} alt="Google Reviews" className="mt-1 text-xs font-medium tracking-wide text-[#55504A] w-5 h-5" />
+             <span className="mt-1 text-xs font-medium tracking-wide text-[#55504A]">
+              Based on google reviews
+            </span> 
+            </div>
+          </div>
 
-        {/* Animated testimonial */}
-        <div
-          key={testimonial.id}
-          className="testimonial-enter w-full"
-        >
-          <p className="mx-auto max-w-2xl font-heading  font-normal leading-relaxed text-white text-2xl xl:text-3xl">
-            "{testimonial.text}"
-          </p>
+          {/* Divider */}
+          <div className="hidden h-12 w-px bg-[#BDB5AA] sm:block" />
 
-          {/* Author */}
-          <div className="mt-7 flex items-center justify-center gap-3">
-            <span className="h-px w-7 bg-[#E8D4BE]/70" />
+          {/* Community */}
+          <div className="flex items-center gap-3">
+            {/* Simple avatar placeholders */}
+            <div className="flex -space-x-3">
+              <div className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#F2EEE5] text-sm font-medium text-white">
+                <img src="https://images.pexels.com/photos/19225870/pexels-photo-19225870.jpeg" alt="" className="flex h-11 w-11 object-cover object-top rounded-full"/>
+              </div>
+              <div className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#F2EEE5] text-sm font-medium text-white">
+                <img src="https://images.pexels.com/photos/3812723/pexels-photo-3812723.jpeg" alt="" className="flex h-11 w-11 object-cover object-top rounded-full"/>
+              </div>
+              <div className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#F2EEE5] text-sm font-medium text-white">
+                <img src="https://images.pexels.com/photos/17014087/pexels-photo-17014087.jpeg" alt="" className="flex h-11 w-11 object-cover object-right rounded-full"/>
+              </div>
+            </div>
 
-            <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-[#E8D4BE] sm:text-xs">
-              {testimonial.author}
-            </span>
-
-            <span className="h-px w-7 bg-[#E8D4BE]/70" />
+            <p className="text-sm text-[#55504A]">
+              10,000+ community of dance lovers
+            </p>
           </div>
         </div>
 
-        {/* Slider controls */}
-        <div className="mt-20 flex items-center gap-5">
-
-          {/* <button
-            onClick={prevSlide}
-            aria-label="Previous testimonial"
-            className="flex h-8 w-8 items-center justify-center rounded-full border border-white/40 text-white transition-all duration-300 hover:bg-white hover:text-black"
+        {/* Student review */}
+        <div className="mx-auto mt-12 max-w-3xl text-center">
+          <div
+            key={testimonial.id}
+            className="testimonial-enter"
           >
-            <CaretLeftIcon size={16} />
-          </button> */}
+            <p className="font-heading text-xl leading-relaxed text-[#3B2A20] sm:text-2xl lg:text-3xl">
+              “{testimonial.text}”
+            </p>
 
-          {/* Pagination dots */}
-          <div className="flex items-center gap-2">
+            <p className="mt-5 text-xs font-semibold uppercase tracking-[0.2em] text-[#7E675A]">
+              {testimonial.author}
+            </p>
+          </div>
+
+          {/* Pagination */}
+          <div className="mt-8 flex justify-center gap-2">
             {testimonials.map((item, index) => (
               <button
                 key={item.id}
                 onClick={() => setActiveSlide(index)}
-                aria-label={`Go to testimonial ${index + 1}`}
+                aria-label={`Go to review ${index + 1}`}
                 className={`h-[3px] rounded-full transition-all duration-500 ${
                   activeSlide === index
-                    ? "w-8 bg-[#E8D4BE]"
-                    : "w-4 bg-white/40 hover:bg-white/80"
+                    ? "w-8 bg-[#7E675A]"
+                    : "w-4 bg-[#B79C8A]/50 hover:bg-[#7E675A]"
                 }`}
               />
             ))}
           </div>
-
-          {/* <button
-            onClick={nextSlide}
-            aria-label="Next testimonial"
-            className="flex h-8 w-8 items-center justify-center rounded-full border border-white/40 text-white transition-all duration-300 hover:bg-white hover:text-black"
-          >
-            <CaretRightIcon size={16} />
-          </button> */}
-
         </div>
       </div>
     </section>

@@ -36,12 +36,12 @@ const DanceStyles = () => {
         {/* Heading */}
         <div className="mb-12 text-center ">
            <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
-            Schools of Dance
+           Choose Your Variety
           </h2>
         </div>
 
         {/* Dance Cards */}
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-x-6 lg:gap-y-10">
+        <div className="mx-auto grid max-w-[1440px] gap-x-8 gap-y-12 grid-cols-2 lg:grid-cols-4 lg:gap-x-6 lg:gap-y-10">
 
           {danceStyles.map((style) => (
             <div
@@ -54,7 +54,7 @@ const DanceStyles = () => {
 
                 {/* Diamond Background */}
                 <div
-                  className="absolute left-1/2 top-[55%] aspect-square w-[145px] -translate-x-1/2 -translate-y-1/2 rotate-45 transition-transform duration-500 group-hover:rotate-[50deg] group-hover:scale-105 sm:w-[155px] lg:w-[145px] xl:w-[220px]"
+                  className="absolute left-1/2 top-[55%] aspect-square w-[100px] -translate-x-1/2 -translate-y-1/2 rotate-45 transition-transform duration-500 group-hover:rotate-[50deg] group-hover:scale-105 sm:w-[155px] lg:w-[145px] xl:w-[220px]"
                   style={{
   background: "linear-gradient(110deg, #49372D 0%, #80695B 35%, #C5B5A7 70%, #E7DDD2 100%)"
 }}
@@ -70,7 +70,7 @@ const DanceStyles = () => {
               </div>
 
               {/* Style Name */}
-              <h3 className="mt-4 text-center heading text-xl font-medium text-[#3B2A20] sm:text-4xl">
+              <h3 className="mt-4 text-center heading text-2xl font-medium text-[#3B2A20] sm:text-4xl">
                 {style.title}
               </h3>
 
@@ -83,7 +83,7 @@ const DanceStyles = () => {
         <div className="mt-16 flex justify-center lg:mt-8">
            <a
               href="#classes"
-              className="group mt-8 inline-flex w-fit  items-center gap-3 px-4 py-2.5 lg:px-6 lg:py-3.5 text-xs font-bold uppercase tracking-[0.18em] text-[#242424] shadow-lg shadow-[#3B2A20]/10 transition-colors duration-300 hover:text-[#3B2A20]"
+              className="group  inline-flex w-fit  items-center gap-3 px-4 py-2.5 lg:px-6 lg:py-3.5 text-xs font-bold uppercase tracking-[0.18em] text-[#242424] shadow-lg shadow-[#3B2A20]/10 transition-colors duration-300 hover:text-[#3B2A20]"
             >
               Apply Today
               <ArrowUpRightIcon
