@@ -19,7 +19,7 @@ const features = [
 export default function WhyChooseUs() {
     return (
         <section className="bg-[#F7F2EC] py-16 lg:py-24">
-            <div className="mx-auto max-w-[1440px] px-4 md:px-8 xl:px-[60px] lg:pb-20">
+            <div className="relative mx-auto max-w-[1440px] px-4 md:px-8 xl:px-[60px] lg:pb-20">
 
                 {/* Section heading */}
                 <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
@@ -73,7 +73,9 @@ export default function WhyChooseUs() {
                     {/* Column 3: Content top, image bottom */}
                     <div className="flex flex-col lg:row-span-2 lg:grid lg:grid-rows-[180px_300px]">
                         <div className="pb-1">
-                            <h3 className="font-heading text-lg font-semibold text-[#3B2A20]">
+                             {/* Empty upper space */}
+                   
+                            <h3 className="font-heading items-end text-lg font-semibold text-[#3B2A20]">
                                 {features[2].title}
                             </h3>
                             <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#6F6258]">
