@@ -6,9 +6,9 @@ import { XIcon, ArrowUpRightIcon } from "@phosphor-icons/react";
 const navItems = [
   { label: "HOME", href: "/" },
   { label: "ABOUT THE STUDIO", href: "/about" },
-  { label: "OUR CLASSES", href: "/classes" },
-  { label: "GALLERY", href: "/gallery" },
-  { label: "TESTIMONIALS", href: "/testimonials" },
+  { label: "PRICING", href: "/pricing" },
+  { label: "PORTFOLIO", href: "/portfolio" },
+  { label: "BLOGS", href: "/blogs" },
   { label: "CONTACT", href: "/contact" },
 ];
 

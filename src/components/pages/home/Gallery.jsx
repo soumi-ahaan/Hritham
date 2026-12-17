@@ -1,4 +1,4 @@
-
+import { ArrowUpRightIcon } from "@phosphor-icons/react";
 const Gallery = () => {
     const images = [
         {
@@ -23,29 +23,38 @@ const Gallery = () => {
         <section className="w-full bg-[#F3F3F3] py-20 sm:py-24">
             <div className="mx-auto max-w-[1440px] px-4 md:px-8 xl:px-[60px]">
 
-                {/* Header */}
-                <div className="mb-10 grid grid-cols-1 gap-6 md:mb-14 md:grid-cols-3">
-                    
+                <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end md:mb-14">
 
-                    <div className="md:col-span-2">
-                        <span className="mb-5 text-[11px] font-medium uppercase tracking-[0.35em] text-[#8B8179] sm:text-xs">
+                    <div>
+                        <span className="sm:mb-5 block text-[9px] sm:text-xs font-medium uppercase tracking-[0.35em] text-[#8B8179]">
                             Fashion • Lifestyle • Inspiration
                         </span>
 
-                         <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
-                            Our Gallery
+                        <h2 className="heading text-[clamp(1.5rem,4vw,2.5rem)] font-normal leading-tight tracking-[0.16em] text-[#292724]">
+                            @dance_Hritham
                         </h2>
                     </div>
+
+                    <div className="self-start sm:self-auto">
+                        <a
+                            href="/portfolio"
+                            className="group inline-flex items-center gap-3 whitespace-nowrap bg-[#F2E7D5] px-4 py-3 text-[11px] font-bold uppercase tracking-[0.13em] text-[#3B2A20] shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:bg-white sm:px-6 sm:py-4"
+                        >
+                            Visit Portfolio
+                            <ArrowUpRightIcon size={20} />
+                        </a>
+                    </div>
+
                 </div>
 
 
                 {/* Gallery */}
-                <div className="grid grid-cols-2 gap-3 md:grid-cols-4  md:gap-4 md:grid-rows-[100px_280px]">
+                <div className="grid grid-cols-2 gap-3 lg:grid-cols-4  lg:gap-4 xl:grid-rows-[100px_280px]">
 
                     {/* First image - Full height on left */}
                     <a
                         href="#"
-                        className="group col-span-2 aspect-1 overflow-hidden md:col-span-1 md:row-span-2 md:aspect-auto"
+                        className="group  aspect-1 overflow-hidden col-span-1 lg:row-span-2 lg:aspect-auto"
                     >
                         <img
                             src={images[0].src}
@@ -55,14 +64,14 @@ const Gallery = () => {
                     </a>
 
                     {/* Empty upper space */}
-                    <div className="hidden md:block md:col-span-3" />
+                    <div className="hidden lg:block lg:col-span-3" />
 
                     {/* Remaining images - Same bottom level */}
                     {images.slice(1).map((image) => (
                         <a
                             key={image.src}
                             href="#"
-                            className="group aspect-square overflow-hidden md:aspect-auto"
+                            className="group lg:aspect-square overflow-hidden lg:aspect-auto"
                         >
                             <img
                                 src={image.src}

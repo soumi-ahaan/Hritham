@@ -7,10 +7,12 @@ import {
 import Header from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
 import Home from "./components/pages/home/Home";
+import WhatsAppButton from "./components/pages/WhatsAppButton";
 
 function App() {
   return (
     <>
+    <WhatsAppButton/>
       <BrowserRouter>
         <Header />
         <Routes>

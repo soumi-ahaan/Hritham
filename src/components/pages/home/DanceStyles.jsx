@@ -35,7 +35,7 @@ const DanceStyles = () => {
 
         {/* Heading */}
         <div className="mb-12 text-center ">
-           <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
+           <h2 className="heading text-[clamp(1.8rem,4vw,3rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
            Choose Your Variety
           </h2>
         </div>
@@ -82,7 +82,7 @@ const DanceStyles = () => {
         {/* Apply Button */}
         <div className="mt-16 flex justify-center lg:mt-8">
            <a
-              href="#classes"
+              href="/contact"
               className="group  inline-flex w-fit  items-center gap-3 px-4 py-2.5 lg:px-6 lg:py-3.5 text-xs font-bold uppercase tracking-[0.18em] text-[#242424] shadow-lg shadow-[#3B2A20]/10 transition-colors duration-300 hover:text-[#3B2A20]"
             >
               Apply Today

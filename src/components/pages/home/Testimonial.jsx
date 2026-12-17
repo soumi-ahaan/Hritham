@@ -39,8 +39,8 @@ export default function Testimonial() {
       <div className="mx-auto max-w-6xl">
 
         {/* Heading */}
-         <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] text-center font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
-          Reviews
+         <h2 className="heading text-[clamp(1.8rem,4vw,2.5rem)] text-center font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
+          What They say
         </h2>
 
         {/* Review summary */}
@@ -102,7 +102,7 @@ export default function Testimonial() {
             key={testimonial.id}
             className="testimonial-enter"
           >
-            <p className="font-heading text-xl leading-relaxed text-[#3B2A20] sm:text-2xl lg:text-3xl">
+            <p className="font-heading text-xl leading-relaxed text-[#3B2A20]">
               “{testimonial.text}”
             </p>
 

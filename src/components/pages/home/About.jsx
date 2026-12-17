@@ -47,7 +47,7 @@ export default function Practices() {
               Who We Are
             </span>
 
-            <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
+            <h2 className="heading text-[clamp(1.8rem,4vw,3rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
               Our Story
             </h2>
 
@@ -60,7 +60,7 @@ export default function Practices() {
 
             {/* Link */}
             <a
-              href="#classes"
+              href="/about"
               className="group mt-8 inline-flex w-fit items-center gap-3 text-xs font-bold uppercase tracking-[0.18em] text-[#8A9F91] transition-colors duration-300 hover:text-[#3B2A20]"
             >
               Learn More

@@ -22,16 +22,16 @@ export default function WhyChooseUs() {
             <div className="relative mx-auto max-w-[1440px] px-4 md:px-8 xl:px-[60px] lg:pb-20">
 
                 {/* Section heading */}
-                <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
+                <h2 className="heading text-[clamp(1.8rem,4vw,3rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
                     Why Choose Us
                 </h2>
 
                 {/* Three column layout */}
-                <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-6 lg:grid-cols-3 lg:grid-rows-[180px_200px] lg:gap-x-4 lg:gap-y-0">
+                <div className="mt-10 grid grid-cols-1 gap-6  md:grid-cols-3  md:gap-x-4 md:gap-y-0">
 
 
                     {/* Column 1: Image top, content bottom */}
-                    <div className="flex flex-col lg:row-span-2 lg:grid lg:grid-rows-[300px_200px]">
+                    <div className="flex flex-col md:row-span-2 md:grid md:grid-rows-[200px_180px] lg:grid-rows-[300px_200px]">
                         <div className="h-full overflow-hidden">
                             <img
                                 src="https://images.pexels.com/photos/6926541/pexels-photo-6926541.jpeg"
@@ -51,7 +51,7 @@ export default function WhyChooseUs() {
                     </div>
 
                     {/* Column 2: Full-height image */}
-                    <div className="relative min-h-[480px] overflow-hidden lg:row-span-2 ">
+                    <div className="relative h-[400px] lg:min-h-[480px] overflow-hidden md:row-span-2 ">
                         <img
                             src="https://images.pexels.com/photos/7319705/pexels-photo-7319705.jpeg"
                             alt="Dancer performing on stage"
@@ -60,7 +60,7 @@ export default function WhyChooseUs() {
 
                         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent" />
 
-                        <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+                        <div className="absolute inset-x-0 bottom-0 p-4">
                             <h3 className="font-heading text-xl font-semibold text-white">
                                 {features[1].title}
                             </h3>
@@ -71,8 +71,8 @@ export default function WhyChooseUs() {
                     </div>
 
                     {/* Column 3: Content top, image bottom */}
-                    <div className="flex flex-col lg:row-span-2 lg:grid lg:grid-rows-[180px_300px]">
-                        <div className="pb-1">
+                    <div className="flex flex-col md:row-span-2 md:grid md:grid-rows-[160px_240px] lg:grid-rows-[180px_300px]">
+                        <div className="pb-3 md:pt-5 lg:pt-20">
                              {/* Empty upper space */}
                    
                             <h3 className="font-heading items-end text-lg font-semibold text-[#3B2A20]">

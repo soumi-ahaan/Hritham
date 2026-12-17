@@ -11,7 +11,7 @@ export default function FreeTrial() {
 
                 {/* Background image */}
                 <div
-                    className="absolute inset-0 -z-20 bg-cover bg-top"
+                    className="absolute inset-0 -z-20 bg-cover bg-top bg-no-repeat"
                     style={{ backgroundImage: `url(${rev})` }}
                 />
 
@@ -63,7 +63,7 @@ export default function FreeTrial() {
                         </Link>
 
                         <Link
-                            to="/plans"
+                            to="/pricing"
                             className="group inline-flex items-center gap-2 border-b border-[#E8D4BE]/50 pb-2 text-xs font-semibold uppercase tracking-[0.15em] text-[#F7F2EC] transition-colors hover:border-[#E8D4BE] hover:text-[#D1B89A]"
                         >
                             View Plans
