@@ -30,7 +30,7 @@ const Teachers = () => {
 
         {/* Heading */}
         <div className="mb-20 text-center ">
-           <h2 className="heading text-[clamp(1.8rem,4vw,3.5rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
+           <h2 className="heading text-[clamp(1.8rem,4vw,3rem)] font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">
             Our Teams
           </h2>
         </div>

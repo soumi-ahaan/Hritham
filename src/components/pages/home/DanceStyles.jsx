@@ -31,7 +31,7 @@ const DanceStyles = () => {
   return (
     <section className="w-full overflow-hidden bg-white pt-16 pb-32">
 
-      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 xl:px-[60px]">
+      <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 xl:px-[60px]">
 
         {/* Heading */}
         <div className="mb-12 text-center ">
