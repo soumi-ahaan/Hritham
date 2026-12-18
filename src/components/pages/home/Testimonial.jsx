@@ -35,8 +35,8 @@ export default function Testimonial() {
   const testimonial = testimonials[activeSlide];
 
   return (
-    <section className="bg-[#F2EEE5] px-5 py-14 sm:py-16 lg:py-20">
-      <div className="mx-auto max-w-6xl">
+    <section className="bg-[#F2EEE5]  py-14 sm:py-16 lg:py-20">
+      <div className="relative mx-auto max-w-6xl px-5">
 
         {/* Heading */}
          <h2 className="heading text-[clamp(1.8rem,4vw,2.5rem)] text-center font-normal uppercase leading-tight tracking-[0.16em] text-[#292724]">

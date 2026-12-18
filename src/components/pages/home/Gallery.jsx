@@ -21,7 +21,7 @@ const Gallery = () => {
 
     return (
         <section className="w-full bg-[#F3F3F3] py-20 sm:py-24">
-            <div className="mx-auto max-w-[1440px] px-4 md:px-8 xl:px-[60px]">
+            <div className="relative mx-auto max-w-[1440px] px-4 md:px-8 xl:px-[60px]">
 
                 <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end md:mb-14">
 

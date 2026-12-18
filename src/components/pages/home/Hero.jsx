@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import browndancer from "../../../assets/browndancer.png";
 import beigeDancer from "../../../assets/beigeDancer.png";
-import {ArrowUpRightIcon , CaretLeftIcon, CaretRightIcon } from "@phosphor-icons/react";
+import { ArrowUpRightIcon, CaretLeftIcon, CaretRightIcon } from "@phosphor-icons/react";
 
 const slides = [
   {
@@ -47,9 +47,13 @@ export default function Hero() {
   }, []);
 
   const slide = slides[activeSlide];
+  const phone = "919876542310"; // Replace with official WhatsApp number
+  const message = encodeURIComponent(
+    "Hello Hritham! I'd like to know more about your dance classes."
+  );
 
   return (
-     <section className="relative isolate h-[680px] min-h-[680px] overflow-hidden bg-[#8D7768] text-[#F7F2EC] sm:h-[780px] sm:min-h-[680px] lg:h-[min(900px,calc(100svh-90px))] lg:min-h-[900px]">
+    <section className="relative isolate h-[680px] min-h-[680px] overflow-hidden bg-[#8D7768] text-[#F7F2EC] sm:h-[780px] sm:min-h-[680px] lg:h-[min(900px,calc(100svh-90px))] lg:min-h-[900px]">
 
 
       {/* BACKGROUND - WARM DANCE STUDIO */}
@@ -118,7 +122,10 @@ export default function Hero() {
             <div className="mt-8 flex flex-wrap items-center gap-2">
 
               <a
-                href="#classes"
+                href={`https://wa.me/${phone}?text=${message}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat with Hritham on WhatsApp"
                 className="group inline-flex items-center gap-4  bg-[#F2E7D5] px-4 py-2.5 lg:px-6 lg:py-3.5 text-[11px] font-bold uppercase tracking-[0.13em] text-[#3B2A20] shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:bg-white sm:px-7 sm:py-4"
               >
                 Explore Classes
@@ -145,11 +152,10 @@ export default function Hero() {
               src={item.image}
               alt="Contemporary dancer performing an expressive movement"
               fetchPriority={index === 0 ? "high" : "auto"}
-              className={`absolute bottom-0 right-0 h-[68%] w-full object-contain object-bottom drop-shadow-[0_25px_35px_rgba(35,20,12,0.25)] transition-[opacity,transform] duration-[1400ms] ease-in-out sm:h-[75%] lg:inset-0 lg:m-auto lg:h-[94%] lg:max-h-[740px] lg:w-[115%] lg:max-w-none lg:translate-x-0 lg:object-contain ${
-                activeSlide === index
+              className={`absolute bottom-0 right-0 h-[68%] w-full object-contain object-bottom drop-shadow-[0_25px_35px_rgba(35,20,12,0.25)] transition-[opacity,transform] duration-[1400ms] ease-in-out sm:h-[75%] lg:inset-0 lg:m-auto lg:h-[94%] lg:max-h-[740px] lg:w-[115%] lg:max-w-none lg:translate-x-0 lg:object-contain ${activeSlide === index
                   ? "translate-x-0 translate-y-0 scale-100 opacity-100"
                   : "translate-x-10 translate-y-3 scale-[0.96] opacity-0"
-              }`}
+                }`}
             />
           ))}
 
@@ -185,11 +191,10 @@ export default function Hero() {
                 key={item.id}
                 onClick={() => setActiveSlide(index)}
                 aria-label={`Go to slide ${index + 1}`}
-                className={`h-[3px] rounded-full transition-all duration-500 ${
-                  activeSlide === index
+                className={`h-[3px] rounded-full transition-all duration-500 ${activeSlide === index
                     ? "w-9 bg-[#F2E7D5]"
                     : "w-4 bg-[#F2E7D5]/40 hover:bg-[#F2E7D5]/80"
-                }`}
+                  }`}
               />
             ))}
           </div>
