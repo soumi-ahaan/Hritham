@@ -13,6 +13,10 @@ const navItems = [
 ];
 
 export default function Header() {
+  const phone = "919876542310"; // Replace with official WhatsApp number
+  const message = encodeURIComponent(
+    "Hello Hritham! I'd like to know more about your dance classes."
+  );
   const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -74,8 +78,8 @@ export default function Header() {
         onClick={() => setMenuOpen(false)}
         tabIndex={menuOpen ? 0 : -1}
         className={`fixed inset-0 z-40 bg-black/30 transition-opacity duration-300 ${menuOpen
-            ? "visible opacity-100"
-            : "invisible pointer-events-none opacity-0"
+          ? "visible opacity-100"
+          : "invisible pointer-events-none opacity-0"
           }`}
       />
 
@@ -126,8 +130,8 @@ export default function Header() {
               onClick={() => setMenuOpen(false)}
               aria-current={isActive(item.href) ? "page" : undefined}
               className={`group flex items-center justify-between border-b border-white/10 py-4 text-sm tracking-[0.15em] transition-all duration-300 lg:py-6 lg:text-lg ${isActive(item.href)
-                  ? "text-[#F2E7D5]"
-                  : "text-white/75 hover:pl-3 hover:text-white"
+                ? "text-[#F2E7D5]"
+                : "text-white/75 hover:pl-3 hover:text-white"
                 }`}
             >
               <span>{item.label}</span>
@@ -141,14 +145,16 @@ export default function Header() {
 
         {/* CTA */}
         <div className="border-t border-white/15 pt-8">
-          <Link
-            to="/classes"
-            onClick={() => setMenuOpen(false)}
+          <a
+            href={`https://wa.me/${phone}?text=${message}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Chat with Hritham on WhatsApp"
             className="group flex w-full items-center justify-between bg-[#F2E7D5] px-6 py-5 text-xs font-bold uppercase tracking-[0.13em] text-[#3B2A20] transition hover:bg-white lg:px-8 lg:py-6"
           >
             Explore Classes
             <ArrowUpRightIcon size={22} />
-          </Link>
+          </a>
 
           <p className="mt-6 text-xs tracking-wider text-white/50">
             Discover the art of movement.
